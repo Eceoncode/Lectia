@@ -11,15 +11,7 @@
 [![Material 3](https://img.shields.io/badge/Design-Material_3-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
 
 </div>
-<div align="center">
-  <a href="#-hakkinda">HAKKINDA</a> &nbsp;|&nbsp;
-  <a href="#-veri-yonetimi-ve-teknik-altyapi">VERİ YÖNETİMİ</a> &nbsp;|&nbsp;
-  <a href="#-öne-çıkan-özellikler">TEMEL ÖZELLİKLER</a> &nbsp;|&nbsp;
-  <a href="#-teknolojik-bileşenler">TEKNOLOJİ</a> &nbsp;|&nbsp;
-  <a href="#-proje-yapisi">PROJE YAPISI</a> &nbsp;|&nbsp;
-  <a href="#-kurulum-ve-çalıştırma">KURULUM</a> &nbsp;|&nbsp;
-  <a href="#-lisans">LİSANS</a>
-</div>
+
 <hr>
 
 <h3><b>✨ HAKKINDA</b></h3>
