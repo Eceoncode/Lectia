@@ -54,8 +54,6 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <hr>
 
-<br>
-
 <h2><b>🛠️ TEKNOLOJİK BİLEŞENLER</b></h2>
 
 ### <b>1. Yazılım Dilleri ve Framework</b>
@@ -85,8 +83,6 @@ lib/
 ```
 
 <hr>
-
-<br>
 
 <h2><b>🏁 KURULUM VE ÇALIŞTIRMA</b></h2>
 
