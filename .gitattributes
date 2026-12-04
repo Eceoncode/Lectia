@@ -1,3 +1,6 @@
 *.dart linguist-detectable=true
 *.kt linguist-detectable=false
 *.kts linguist-detectable=false
+
+app/src/**/*.kt linguist-detectable=false
+app/src/**/*.kts linguist-detectable=false
