@@ -99,7 +99,7 @@ lib/
     flutter run
     ```
     
-<h3><b>📄 LİSANS</b></h3>
+<h3><b>📄 LİSANS </b></h3>
 
 Bu proje açık kaynaklıdır ve MIT Lisansı kapsamında sunulmaktadır.
 
