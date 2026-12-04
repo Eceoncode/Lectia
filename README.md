@@ -105,9 +105,5 @@ Bu proje açık kaynaklıdır ve MIT Lisansı kapsamında sunulmaktadır.
 
 <hr>
 
-<div align="center">
-  <p>⭐ Repoyu yararlı bulduysanız yıldızlayabilirsiniz.</p>
-
 <small>© 2026 Lectia - Dijital Kitaplık </small>
-</div>
 
