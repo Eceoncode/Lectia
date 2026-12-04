@@ -14,7 +14,7 @@
 
 <hr>
 
-<h2><b>✨ HAKKINDA</b></h2>
+<h3><b>✨ HAKKINDA</b></h3>
 
 <b>Lectia</b>, modern yazılım standartları ile geliştirilmiş, kullanıcı odaklı bir dijital kitaplık ve okuma platformudur. Uygulama, hem <b>iOS</b> hem de <b>Android</b> işletim sistemlerinde yüksek performansla çalışmak üzere <b>Flutter SDK</b> kullanılarak çapraz platform mimarisiyle geliştirilmiştir.
 
