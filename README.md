@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="120" height="120">
+<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="140" height="140">
 
 <br>
 
@@ -94,7 +94,7 @@ lib/
 ### <b>🛠️ Adımlar</b>
 1.  **Depoyu Klonlayın:**
     ```bash
-    git clone https://github.com/ece/lectia.git
+    git clone https://github.com/Eceoncode/Lectia.git
     ```
 2.  **Bağımlılıkları Yükleyin:**
     ```bash
