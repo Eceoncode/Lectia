@@ -80,12 +80,12 @@ lib/
 
 <h3><b>🏁 KURULUM VE ÇALIŞTIRMA</b></h3>
 
-### <b>💻 Gereksinimler</b>
+### <b> Gereksinimler</b>
 *   Sisteminizde **Flutter SDK** yüklü olmalıdır.
 *   **Android Studio** veya **Visual Studio Code** (Flutter eklentisi ile).
 *   Bağlı bir mobil cihaz veya aktif bir emülatör.
 
-### <b>🛠️ Adımlar</b>
+### <b>️ Adımlar</b>
 1.  **Depoyu Klonlayın:**
     ```bash
     git clone https://github.com/Eceoncode/Lectia.git
