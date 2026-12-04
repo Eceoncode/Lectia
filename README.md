@@ -70,7 +70,6 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 *   <small>**google_fonts:** Modern ve temiz tipografi desteği sağlayan yazı tipi kütüphanesi.</small>
 *   <small>**intl:** Çoklu dil desteği, tarih ve sayı biçimlendirme standartları.</small>
 
-<br>
 
 <hr>
 
@@ -84,8 +83,6 @@ lib/
 ├── 🧩 components/     # Tekrar kullanılabilir UI bileşenleri (Kartlar, Grafikler)
 └── 🎭 theme/          # Material 3 Renk, Tipografi ve Tema tanımları
 ```
-
-<br>
 
 <hr>
 
