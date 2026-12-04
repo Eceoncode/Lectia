@@ -4,3 +4,4 @@
 
 app/src/**/*.kt linguist-detectable=false
 app/src/**/*.kts linguist-detectable=false
+
