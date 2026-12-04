@@ -1,0 +1,3 @@
+*.dart linguist-detectable=true
+*.kt linguist-detectable=false
+*.kts linguist-detectable=false
