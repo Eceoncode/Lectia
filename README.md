@@ -37,10 +37,8 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 | <small>🔄 **Senkronizasyon**</small> | <small>**ChangeNotifier**</small> | <small>Uygulama içi (Favorilere ekleme, profil güncelleme vb.) tüm değişiklikler anlık olarak UI katmanına yansıtılır.</small> |
 | <small>🛡️ **Güvenlik**</small> | <small>**Sandbox Isolation**</small> | <small>Kullanıcı verileri işletim sistemi seviyesinde (iOS Sandbox / Android UID) izole edilerek güvenli bir alanda saklanır.</small> |
 
-<br>
 
 <hr>
-
 
 <h2><b>🚀 TEMEL ÖZELLİKLER</b></h2>
 
@@ -53,8 +51,6 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 | 📖 **Kitap Profili** | Eser özetleri, yazar bilgileri ve anlık "Şimdi Oku" entegrasyonu. |
 | 🖥️ **Okuyucu Motoru** | Dinamik yazı boyutu kontrolü ve Material 3 tabanlı karanlık mod desteği. |
 | ⚙️ **Ayarlar & Profil** | Çoklu dil desteği, kullanıcı profil yönetimi ve tema tercihleri. |
-
-<br>
 
 <hr>
 
