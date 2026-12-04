@@ -98,7 +98,7 @@ lib/
     ```bash
     flutter run
     ```
-<br>
+    
 <h3><b>📄 LİSANS</b></h3>
 
 Bu proje açık kaynaklıdır ve MIT Lisansı kapsamında sunulmaktadır.
