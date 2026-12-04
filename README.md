@@ -98,7 +98,6 @@ lib/
     ```bash
     flutter run
     ```
-
 <br>
 <h3><b>📄 LİSANS</b></h3>
 
