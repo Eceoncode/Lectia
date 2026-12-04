@@ -18,7 +18,7 @@
   <a href="#-öne-çıkan-özellikler"> Temel Özellikler</a> &nbsp;
   <a href="#-teknolojik-bileşenler"> Kullanılan Teknolojiler</a> &nbsp;
   <a href="#-proje-yapisi"> Proje Yapısı</a> &nbsp;
-  <a href="#-kurulum-ve-çalıştırma"> Kurulum ve Çalıştırma</a> &nbsp;
+  <a href="#-kurulum-ve-çalıştırma"> Kurulum </a> &nbsp;
   <a href="#-lisans"> Lisans</a>
 </div>
 <hr>
