@@ -106,3 +106,9 @@ Bu proje açık kaynaklıdır ve MIT Lisansı kapsamında sunulmaktadır.
 
 <hr>
 
+<div align="center">
+  <p>❤️ Sevgiyle geliştirildi.</p>
+
+<small>© 2026 Lectia - Dijital Kitaplık </small>
+</div>
+
