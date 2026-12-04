@@ -13,13 +13,13 @@
 </div>
 
 <div align="center">
-  <a href="#-hakkinda">🔹 HAKKINDA</a> &nbsp;
-  <a href="#-veri-yonetimi-ve-teknik-altyapi">🔹 VERİ YÖNETİMİ</a> &nbsp;
-  <a href="#-öne-çıkan-özellikler">🔹 TEMEL ÖZELLİKLER</a> &nbsp;
-  <a href="#-teknolojik-bileşenler">🔹 TEKNOLOJİ</a> &nbsp;
-  <a href="#-proje-yapisi">🔹 PROJE YAPISI</a> &nbsp;
-  <a href="#-kurulum-ve-çalıştırma">🔹 KURULUM</a> &nbsp;
-  <a href="#-lisans">🔹 LİSANS</a>
+  <a href="#-hakkinda"> Hakkında</a> &nbsp;
+  <a href="#-veri-yonetimi-ve-teknik-altyapi"> Veri Yönetimi ve Altyapı</a> &nbsp;
+  <a href="#-öne-çıkan-özellikler"> Temel Özellikler</a> &nbsp;
+  <a href="#-teknolojik-bileşenler"> Kullanılan Teknolojiler</a> &nbsp;
+  <a href="#-proje-yapisi"> Proje Yapısı</a> &nbsp;
+  <a href="#-kurulum-ve-çalıştırma"> Kurulum ve Çalıştırma</a> &nbsp;
+  <a href="#-lisans"> Lisans</a>
 </div>
 <hr>
 
