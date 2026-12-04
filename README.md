@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="160" height="160">
+<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="180" height="180">
+
 <h1><b>LECTIA - DİJİTAL KİTAPLIK</b></h1>
 
 [![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
