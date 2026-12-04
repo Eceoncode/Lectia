@@ -22,7 +22,7 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <hr>
 
-<h2><b>📊 VERİ YÖNETİMİ VE TEKNİK ALTYAPI</b></h2>
+<h3><b>📊 VERİ YÖNETİMİ VE TEKNİK ALTYAPI</b></h3>
 
 | <small>**BİLEŞEN**</small> | <small>**KULLANILAN YÖNTEM**</small> | <small>**AÇIKLAMA**</small> |
 | :--- | :--- | :--- |
@@ -34,7 +34,7 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <hr>
 
-<h2><b>🚀 TEMEL ÖZELLİKLER</b></h2>
+<h3><b>🚀 TEMEL ÖZELLİKLER</b></h3>
 
 | **MODÜL** | **FONKSİYONEL DETAYLAR** |
 | :--- | :--- |
@@ -48,7 +48,7 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <hr>
 
-<h2><b>🛠️ TEKNOLOJİK BİLEŞENLER</b></h2>
+<h3><b>🛠️ TEKNOLOJİK BİLEŞENLER</b></h3>
 
 ### <b>1. Yazılım Dilleri ve Framework</b>
 *   <small>**Framework:** **Flutter SDK (v3.0.0+)** - iOS ve Android için tek kod tabanlı geliştirme altyapısı.</small>
@@ -65,7 +65,7 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <hr>
 
-<h2><b>📂 PROJE YAPISI</b></h2>
+<h3><b>📂 PROJE YAPISI</b></h3>
 
 ```text
 lib/
@@ -78,7 +78,7 @@ lib/
 
 <hr>
 
-<h2><b>🏁 KURULUM VE ÇALIŞTIRMA</b></h2>
+<h3><b>🏁 KURULUM VE ÇALIŞTIRMA</b></h3>
 
 ### <b>💻 Gereksinimler</b>
 *   Sisteminizde **Flutter SDK** yüklü olmalıdır.
