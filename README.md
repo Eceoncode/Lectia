@@ -26,8 +26,6 @@
 
 Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler türlere kadar uzanan geniş bir arşivi dijital ortamda en yüksek konforla sunmaktır. Okuma alışkanlıklarını istatistiksel verilerle takip eden, metinden sese dönüşüm (TTS) teknolojisi ile kitapları seslendirebilen ve her okurun görsel tercihlerine göre tamamen kişiselleştirilebilen modüler bir yapıya sahiptir.
 
-<br>
-
 <hr>
 
 <h2><b>📊 VERİ YÖNETİMİ VE TEKNİK ALTYAPI</b></h2>
