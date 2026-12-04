@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.icons8.com/fluency/120/book.png" alt="Lectia Logo" width="120" height="120">
+<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="120" height="120">
 
 <br>
 
@@ -49,9 +49,8 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <hr>
 
-<br>
 
-<h2><b>🚀 ÖNE ÇIKAN ÖZELLİKLER</b></h2>
+<h2><b>🚀 TEMEL ÖZELLİKLER</b></h2>
 
 | **MODÜL** | **FONKSİYONEL DETAYLAR** |
 | :--- | :--- |
@@ -86,8 +85,6 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 <br>
 
 <hr>
-
-<br>
 
 <h2><b>📂 PROJE YAPISI</b></h2>
 
