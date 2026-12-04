@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="180" height="180">
+<img src="app/src/main/res/drawable/ic_launcher_foreground.png" alt="Lectia Logo" width="200" height="200">
 
 <h1><b>LECTIA - DİJİTAL KİTAPLIK</b></h1>
 
