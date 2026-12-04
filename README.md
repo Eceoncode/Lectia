@@ -12,15 +12,26 @@
 
 </div>
 
-<div align="center">
-  <a href="#-hakkinda"> Hakkında</a> &nbsp;
-  <a href="#-veri-yonetimi-ve-teknik-altyapi"> Veri Yönetimi ve Altyapı</a> &nbsp;
-  <a href="#-öne-çıkan-özellikler"> Temel Özellikler</a> &nbsp;
-  <a href="#-teknolojik-bileşenler"> Kullanılan Teknolojiler</a> &nbsp;
-  <a href="#-proje-yapisi"> Proje Yapısı</a> &nbsp;
-  <a href="#-kurulum-ve-çalıştırma"> Kurulum </a> &nbsp;
-  <a href="#-lisans"> Lisans</a>
-</div>
+<a id="hakkinda"></a>
+<h3><b>✨ HAKKINDA</b></h3>
+
+<a id="veri-yonetimi"></a>
+<h3><b>📊 VERİ YÖNETİMİ VE TEKNİK ALTYAPI</b></h3>
+
+<a id="temel-ozellikler"></a>
+<h3><b>🚀 ÖNE ÇIKAN ÖZELLİKLER</b></h3>
+
+<a id="teknolojik-bilesenler"></a>
+<h3><b>🛠️ TEKNOLOJİK BİLEŞENLER</b></h3>
+
+<a id="proje-yapisi"></a>
+<h3><b>📂 PROJE YAPISI</b></h3>
+
+<a id="kurulum"></a>
+<h3><b>🏁 KURULUM VE ÇALIŞTIRMA</b></h3>
+
+<a id="lisans"></a>
+<h3><b>📄 LİSANS</b></h3>
 <hr>
 
 <h3><b>✨ HAKKINDA</b></h3>
