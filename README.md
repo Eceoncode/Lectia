@@ -24,12 +24,12 @@ Uygulamanın temel amacı, kullanıcılara klasik edebiyat eserlerinden popüler
 
 <h3><b>📊 VERİ YÖNETİMİ VE TEKNİK ALTYAPI</b></h3>
 
-| <small>**BİLEŞEN**</small> | <small>**KULLANILAN YÖNTEM**</small> | <small>**AÇIKLAMA**</small> |
-| :--- | :--- | :--- |
-| <small>💾 **Veri Tabanı**</small> | <small>**In-Memory Caching**</small> | <small>Veriler uygulama çalışma süresince bellekte (`LectiaRepository`) tutulur.</small> |
-| <small>🌐 **API / Servis**</small> | <small>**Mock Data / Statik Veri**</small> | <small>Kitap ve bölüm içerikleri uygulama içerisindeki optimize edilmiş statik listelerden sağlanır.</small> |
-| <small>🔄 **Senkronizasyon**</small> | <small>**ChangeNotifier**</small> | <small>Uygulama içi (Favorilere ekleme, profil güncelleme vb.) tüm değişiklikler anlık olarak UI katmanına yansıtılır.</small> |
-| <small>🛡️ **Güvenlik**</small> | <small>**Sandbox Isolation**</small> | <small>Kullanıcı verileri işletim sistemi seviyesinde (iOS Sandbox / Android UID) izole edilerek güvenli bir alanda saklanır.</small> |
+| <small>**BİLEŞEN**</small>         | <small>**KULLANILAN YÖNTEM**</small> | <small>**AÇIKLAMA**</small> |
+|:-----------------------------------| :--- | :--- |
+| <small> **Veri Tabanı**</small>    | <small>**In-Memory Caching**</small> | <small>Veriler uygulama çalışma süresince bellekte (`LectiaRepository`) tutulur.</small> |
+| <small> **API / Servis**</small>   | <small>**Mock Data / Statik Veri**</small> | <small>Kitap ve bölüm içerikleri uygulama içerisindeki optimize edilmiş statik listelerden sağlanır.</small> |
+| <small> **Senkronizasyon**</small> | <small>**ChangeNotifier**</small> | <small>Uygulama içi (Favorilere ekleme, profil güncelleme vb.) tüm değişiklikler anlık olarak UI katmanına yansıtılır.</small> |
+| <small> **Güvenlik**</small>     | <small>**Sandbox Isolation**</small> | <small>Kullanıcı verileri işletim sistemi seviyesinde (iOS Sandbox / Android UID) izole edilerek güvenli bir alanda saklanır.</small> |
 
 
 <hr>
