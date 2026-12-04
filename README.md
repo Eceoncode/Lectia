@@ -18,8 +18,8 @@
   <a href="#temel-ozellikler">🔹 TEMEL ÖZELLİKLER</a> &nbsp; | &nbsp;
   <a href="#teknolojik-bilesenler">🔹 TEKNOLOJİ</a> &nbsp; | &nbsp;
   <a href="#proje-yapisi">🔹 PROJE YAPISI</a> &nbsp; | &nbsp;
-  <a href="#kurulum">🔹 KURULUM</a> &nbsp; | &nbsp;
-  <a href="#lisans">🔹 LİSANS</a>
+  <a href="#Kurulum"> Kurulum</a> &nbsp; | &nbsp;
+  <a href="#Lisans"> Lisans</a>
 </div>
 <hr>
 
