@@ -4,14 +4,11 @@
 
 <h1><b>LECTIA - DİJİTAL KİTAPLIK</b></h1>
 
-
 [![Flutter](https://img.shields.io/badge/Framework-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Language-Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/)
 [![iOS](https://img.shields.io/badge/Platform-iOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://www.apple.com/ios/)
 [![Material 3](https://img.shields.io/badge/Design-Material_3-6750A4?style=for-the-badge&logo=materialdesign&logoColor=white)](https://m3.material.io/)
-
-<br>
 
 </div>
 
